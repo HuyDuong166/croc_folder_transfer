@@ -8,12 +8,9 @@ Bộ mã nguồn thực hành, đối chiếu và tài liệu kỹ thuật cho *
 croc5-study-kit/
 ├── source/
 │   ├── croc5/                    # Mã nguồn Croc5 đã nâng cấp
-│   └── croc-original-v11.6.5/    # Mã nguồn Croc v11.6.5 gốc để đối chiếu
 ├── docs/
 │   ├── Bao_cao_tong_hop_Croc5.md # Báo cáo tổng hợp & sổ tay kỹ thuật
 │   ├── Bao_cao_tong_hop_Croc5.pdf
-│   ├── So_tay_hoc_Croc5.pdf
-│   └── ...
 ├── lab/
 │   ├── build.ps1 / build.sh      # Script build bin/croc5(.exe) & bin/croc-original(.exe)
 │   ├── env.ps1 / env.sh          # Thiết lập môi trường sender / receiver
