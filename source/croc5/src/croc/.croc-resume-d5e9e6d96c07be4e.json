@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "session_id": "d5e9e6d96c07be4e",
+  "role": "receiver",
+  "shared_secret": "socks-remote-dns",
+  "relay_address": "relay.socks-test.invalid:9009",
+  "relay_address6": "",
+  "relay_password": "pass123",
+  "public_relay": false,
+  "room_name": "d91b32a602ed98a656b010efafbd9626c4c84c998ce5ad93a0fdaaf4aad0939a",
+  "sync": false,
+  "hash_algorithm": "xxhash",
+  "no_compress": false,
+  "no_bundle": false,
+  "chunk_size": 32768,
+  "files": [
+    {
+      "index": 0,
+      "folder_remote": ".",
+      "name": "payload.txt",
+      "size": 221184,
+      "mode": 438,
+      "mod_time": "2026-12-07T16:26:27.6697649+07:00",
+      "file_hash": "Us4j3o1drA8=",
+      "completed": true,
+      "verified_offset": 221184,
+      "chunk_hashes": [
+        "O4gPBo+BZbbjKbCXbAdfAdul5cabQOhnWM3O2Tg924w=",
+        "HOzQEwfUHX5AABl9S0f0W4DqzhgPqDpnk0j6giK3cFI=",
+        "gv5Cs0oAioo9JcBEV99Gx1bQXg/us1fZxcq9yF3cXUw=",
+        "vjv2KvTKwZAUFl2VHtPr+spNoFhho+GqFyDVCqLwoW4=",
+        "dDgNcjkpBBalyjEREOraIt9U+/nOzTixFDDlldk3qAE=",
+        "+CAaLOTVLauvgyVCium1M52CJP8uB0imMjDOSs2D4Qw=",
+        "K+XlLaW578T1ZUl9SK05eocHLhrjX6rk6Wh/Kt0OQJY="
+      ],
+      "written_chunks": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    }
+  ],
+  "updated_at": "2026-12-07T09:26:28.0146116Z"
+}

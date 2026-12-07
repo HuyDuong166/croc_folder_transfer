@@ -1,0 +1,27 @@
+KIEM CHUNG CAC LENH TRONG TAI LIEU
+Ngay 30/11/2026 tren Linux, ket noi loopback 127.0.0.1
+Hai binary duoc build tu ma nguon trong goi.
+
+{
+  "croc-original": "SAME       hello.txt\nSAME       same.txt\nSAME       sub/old.txt",
+  "croc5": "SAME       hello.txt\nSAME       same.txt\nSAME       sub/old.txt",
+  "sync": "SAME       hello.txt\nSAME       new.txt\nSAME       same.txt",
+  "trash_files": [
+    "local.txt",
+    "old.txt"
+  ],
+  "old_preserved": true,
+  "checkpoint_files": [
+    ".croc-resume-cc17e7a0e5db7553.json"
+  ],
+  "resume_new_matches": true
+}
+
+Cac ket qua nay khong thay the kiem thu lai sau khi thay doi ma nguon.
+
+
+PowerShell documentation revision (2026-11-30):
+Added paired PowerShell exercises, lab/build.ps1 and lab/env.ps1.
+Reviewed shell syntax and Windows config lookup against Go and Croc source.
+No PowerShell/Windows runtime was available; these additions were not executed
+on Windows. Existing Linux transfer results above remain Linux-only evidence.
