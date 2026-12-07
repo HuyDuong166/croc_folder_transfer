@@ -1,0 +1,12 @@
+﻿tep,trang_thai,so_dong_goc,so_dong_croc5,ghi_chu
+src/cli/cli.go,MODIFIED,1298,1403,Giao dien va co dieu khien
+src/croc/croc.go,MODIFIED,4024,4567,Noi cac luong xu li
+src/croc/sync.go,ADDED,0,177,Dong bo va don tep du
+src/croc/session_resume.go,ADDED,0,565,Checkpoint va xac minh chunk
+src/croc/receive_transaction.go,ADDED,0,535,Bao ve ban cu va fallback
+src/croc/receive_preflight.go,MODIFIED,141,159,Doi chieu receiver va du lieu tam
+src/croc/bundle.go,MODIFIED,871,939,Tich hop nhan tam trong bundle
+src/croc/file_manifest.go,MODIFIED,426,432,Them thong tin sync
+src/croc/transfer_progress.go,MODIFIED,122,241,Tinh tien do qua ket noi lai
+src/croc/file_preparation.go,SAME,161,161,Co che ke thua khong thay doi o moc nay
+src/croc/staged_transport.go,SAME,368,368,Co che ke thua khong thay doi o moc nay
