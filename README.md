@@ -20,8 +20,6 @@ croc5-study-kit/
 │   ├── reset.py                  # Tạo dữ liệu mẫu (baseline | sync | protect)
 │   ├── mutate.py                 # Tạo thay đổi cho kịch bản --sync
 │   └── verify.py                 # Đối chiếu SHA-256 giữa sender và receiver
-├── bin/                          # Thư mục chứa binary sau khi build (không push lên Git)
-└── work/                         # Thư mục thực hành tạm & checkpoint (không push lên Git)
 ```
 
 ## Các cải tiến chính của Croc5
